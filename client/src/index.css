@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* purple ki jagah teal */
+@theme {
+  --color-violet-50: #f2f8f7;
+  --color-violet-100: #d7eeeb;
+  --color-violet-200: #c3e4e0;
+  --color-violet-500: #3a9d95;
+  --color-violet-600: #2b857f;
+  --color-violet-700: #24706d;
+}
+
+.bg-violet-700 { background-image: linear-gradient(135deg, #24706d, #35628c); }
+
+/* dark mode */
+.dark {
+  color-scheme: dark;
+  color: #e2e8f0;
+  background: #111a27;
+  --color-slate-800: #e2e8f0;
+  --color-slate-500: #9fb0c4;
+}
+.dark .bg-violet-50 { background-color: #111a27; }
+.dark .bg-white { background-color: #1c293b; }
+.dark .bg-slate-100 { background-color: #2b3a50; }
+.dark .bg-violet-700 { background-image: linear-gradient(135deg, #1b5250, #27476b); }
+.dark .text-violet-700 { color: #7fd1c8; }
+.dark .border-violet-100 { border-color: #2b3a50; }
+
+/* dark mein halke colour wale boxes par gehra text */
+.dark :is(.bg-orange-100, .bg-violet-100, .bg-sky-100, .bg-pink-100, .bg-yellow-100, .bg-red-100,
+  .bg-fuchsia-100, .bg-emerald-100, .bg-lime-100, .bg-cyan-100, .bg-rose-100) { color: #1e293b; }
+.dark .bg-violet-100.text-violet-700 { color: #1b5250; }
+.dark .recharts-default-tooltip { background: #1c293b !important; }
